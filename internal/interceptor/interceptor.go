@@ -10,7 +10,7 @@ import (
 	"google.golang.org/grpc/status"
 	"k8s.io/klog/v2"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/metrics"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/metrics"
 )
 
 func Recovery(ctx context.Context, req any, info *grpc.UnaryServerInfo, handler grpc.UnaryHandler) (resp any, err error) {

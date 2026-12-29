@@ -8,7 +8,7 @@ import (
 
 	sdk "github.com/cloudscale-ch/cloudscale-go-sdk/v8"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale"
 )
 
 var _ cloudscale.Client = (*MockClient)(nil)

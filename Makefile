@@ -1,6 +1,6 @@
 BINARY     := autoscaler-cloudscale
-MODULE     := github.com/kubeterm-sh/autoscaler-cloudscale
-IMAGE      := ghcr.io/kubeterm-sh/autoscaler-cloudscale
+MODULE     := github.com/ottavo-sh/autoscaler-cloudscale
+IMAGE      := ghcr.io/ottavo-sh/autoscaler-cloudscale
 VERSION    ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo dev)
 COMMIT     := $(shell git rev-parse --short HEAD 2>/dev/null || echo unknown)
 BUILD_DATE := $(shell date -u +%Y-%m-%dT%H:%M:%SZ)
@@ -13,7 +13,7 @@ LDFLAGS := -s -w \
 GOFLAGS := -trimpath
 
 UPSTREAM_PROTO := https://raw.githubusercontent.com/kubernetes/autoscaler/master/cluster-autoscaler/cloudprovider/externalgrpc/protos/externalgrpc.proto
-GO_PACKAGE     := github.com/kubeterm-sh/autoscaler-cloudscale/proto
+GO_PACKAGE     := github.com/ottavo-sh/autoscaler-cloudscale/proto
 
 .PHONY: all build build-linux clean test test-cover lint proto proto-sync docker docker-push help
 

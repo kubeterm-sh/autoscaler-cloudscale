@@ -23,7 +23,7 @@ import "google/protobuf/descriptor.proto";
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/duration.proto";
 
-option go_package = "github.com/kubeterm-sh/autoscaler-cloudscale/proto";
+option go_package = "github.com/ottavo-sh/autoscaler-cloudscale/proto";
 
 service CloudProvider {
   // CloudProvider specific RPC functions

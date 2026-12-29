@@ -14,9 +14,9 @@ import (
 	"k8s.io/apimachinery/pkg/api/resource"
 	"k8s.io/klog/v2"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/config"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/metrics"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/config"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/metrics"
 )
 
 type NodeGroup struct {

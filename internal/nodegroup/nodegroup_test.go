@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	cstesting "github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale/testing"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/config"
+	cstesting "github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale/testing"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/config"
 )
 
 func newTestGroup(t *testing.T, minSize, maxSize int) (*NodeGroup, *cstesting.MockClient) {

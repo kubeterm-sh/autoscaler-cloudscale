@@ -12,7 +12,7 @@ import (
 	"golang.org/x/oauth2"
 	"k8s.io/klog/v2"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/metrics"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/metrics"
 )
 
 // Client defines the operations needed by the autoscaler.

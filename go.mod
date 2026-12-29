@@ -1,4 +1,4 @@
-module github.com/kubeterm-sh/autoscaler-cloudscale
+module github.com/ottavo-sh/autoscaler-cloudscale
 
 go 1.26.2
 

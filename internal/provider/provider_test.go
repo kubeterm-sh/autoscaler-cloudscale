@@ -3,9 +3,9 @@ package provider
 import (
 	"testing"
 
-	cstesting "github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale/testing"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/config"
-	pb "github.com/kubeterm-sh/autoscaler-cloudscale/proto"
+	cstesting "github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale/testing"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/config"
+	pb "github.com/ottavo-sh/autoscaler-cloudscale/proto"
 )
 
 func newTestProvider(t *testing.T) (*Provider, *cstesting.MockClient) {
