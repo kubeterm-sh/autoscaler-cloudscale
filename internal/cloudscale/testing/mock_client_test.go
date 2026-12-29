@@ -33,7 +33,7 @@ func TestMockClient_CreateAndList(t *testing.T) {
 	}
 
 	tags := sdk.TagMap{"group": "pool1"}
-	req := sdk.ServerRequest{Name: "new-server", Flavor: "flex-8-2", TaggedResourceRequest: sdk.TaggedResourceRequest{Tags: &tags}}
+	req := sdk.ServerRequest{Name: "new-server", Flavor: "flex-8-2", Tags: &tags}
 	created, err := mock.CreateServer(ctx, &req)
 	if err != nil {
 		t.Fatalf("unexpected error: %v", err)

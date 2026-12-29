@@ -304,9 +304,7 @@ func (ng *NodeGroup) buildServerRequest(suffix string) *sdk.ServerRequest {
 		UserData:          ng.cfg.UserData,
 		UsePublicNetwork:  &usePublic,
 		UsePrivateNetwork: &usePrivate,
-		TaggedResourceRequest: sdk.TaggedResourceRequest{
-			Tags: &tags,
-		},
+		Tags:              &tags,
 	}
 	if ng.cfg.ServerGroupUUID != "" {
 		req.ServerGroups = []string{ng.cfg.ServerGroupUUID}

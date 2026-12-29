@@ -8,7 +8,6 @@ import (
 	"google.golang.org/grpc/status"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/api/resource"
-	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/klog/v2"
 
 	"github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale"
@@ -181,10 +180,8 @@ func (p *Provider) NodeGroupTemplateNodeInfo(ctx context.Context, req *pb.NodeGr
 	cpu, memory, ephemeral := nodegroup.AllocatableResource(info.VCPUCount, info.MemoryGB, info.DiskSizeGB)
 
 	node := &corev1.Node{
-		ObjectMeta: metav1.ObjectMeta{
-			Name:   "template-" + ngID,
-			Labels: ng.Labels(),
-		},
+		Name:   "template-" + ngID,
+		Labels: ng.Labels(),
 		Spec: corev1.NodeSpec{
 			Taints: convertTaints(ng.Taints()),
 		},
