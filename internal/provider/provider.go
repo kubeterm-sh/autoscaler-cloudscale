@@ -11,12 +11,12 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/klog/v2"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/config"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/metrics"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/nodegroup"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/config"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/metrics"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/nodegroup"
 
-	pb "github.com/kubeterm-sh/autoscaler-cloudscale/proto"
+	pb "github.com/ottavo-sh/autoscaler-cloudscale/proto"
 )
 
 type Provider struct {

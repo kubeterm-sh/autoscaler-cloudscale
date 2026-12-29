@@ -23,13 +23,13 @@ import (
 	"google.golang.org/grpc/reflection"
 	"k8s.io/klog/v2"
 
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/cloudscale"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/config"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/interceptor"
-	_ "github.com/kubeterm-sh/autoscaler-cloudscale/internal/metrics"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/internal/provider"
-	"github.com/kubeterm-sh/autoscaler-cloudscale/pkg/version"
-	pb "github.com/kubeterm-sh/autoscaler-cloudscale/proto"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/cloudscale"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/config"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/interceptor"
+	_ "github.com/ottavo-sh/autoscaler-cloudscale/internal/metrics"
+	"github.com/ottavo-sh/autoscaler-cloudscale/internal/provider"
+	"github.com/ottavo-sh/autoscaler-cloudscale/pkg/version"
+	pb "github.com/ottavo-sh/autoscaler-cloudscale/proto"
 )
 
 func main() {

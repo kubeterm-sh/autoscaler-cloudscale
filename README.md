@@ -1,8 +1,8 @@
 # autoscaler-cloudscale
 
-[![Go Version](https://img.shields.io/github/go-mod/go-version/kubeterm-sh/autoscaler-cloudscale)](https://go.dev/)
-[![License](https://img.shields.io/github/license/kubeterm-sh/autoscaler-cloudscale)](./LICENSE)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/kubeterm-sh/autoscaler-cloudscale/test.yml?branch=main)](https://github.com/kubeterm-sh/autoscaler-cloudscale/actions)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/ottavo-sh/autoscaler-cloudscale)](https://go.dev/)
+[![License](https://img.shields.io/github/license/ottavo-sh/autoscaler-cloudscale)](./LICENSE)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/ottavo-sh/autoscaler-cloudscale/test.yml?branch=main)](https://github.com/ottavo-sh/autoscaler-cloudscale/actions)
 
 An [external gRPC cloud provider](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler/cloudprovider/externalgrpc) for the Kubernetes [Cluster Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler) that manages [cloudscale.ch](https://cloudscale.ch) servers.
 
@@ -65,7 +65,7 @@ They run as separate Deployments connected over gRPC with mTLS (certificates man
 
 ```bash
 helm install autoscaler-cloudscale \
-  oci://ghcr.io/kubeterm-sh/charts/autoscaler-cloudscale \
+  oci://ghcr.io/ottavo-sh/charts/autoscaler-cloudscale \
   --namespace kube-system \
   --set cloudscaleAPI.token="your-token" \
   -f my-values.yaml

@@ -4,9 +4,9 @@ description: Kubernetes Cluster Autoscaler cloud provider for cloudscale.ch (ext
 type: application
 version: 0.1.0
 appVersion: "0.1.0"
-home: https://github.com/kubeterm-sh/autoscaler-cloudscale
+home: https://github.com/ottavo-sh/autoscaler-cloudscale
 sources:
-  - https://github.com/kubeterm-sh/autoscaler-cloudscale
+  - https://github.com/ottavo-sh/autoscaler-cloudscale
 keywords:
   - autoscaler
   - cloudscale
