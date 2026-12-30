@@ -99,13 +99,11 @@ func (m *MockClient) CreateServer(ctx context.Context, req *sdk.ServerRequest) (
 	}
 
 	server := sdk.Server{
-		UUID:           uuid,
-		Name:           req.Name,
-		Status:         "running",
-		TaggedResource: sdk.TaggedResource{Tags: tags},
-		ZonalResource: sdk.ZonalResource{
-			Zone: sdk.ZoneStub{Slug: req.Zone},
-		},
+		UUID:   uuid,
+		Name:   req.Name,
+		Status: "running",
+		Tags:   tags,
+		Zone:   sdk.ZoneStub{Slug: req.Zone},
 	}
 
 	m.Servers = append(m.Servers, server)
@@ -137,7 +135,7 @@ func (m *MockClient) AddServer(uuid, name string, tags map[string]string) {
 	defer m.mu.Unlock()
 	m.Servers = append(m.Servers, sdk.Server{
 		UUID: uuid, Name: name, Status: "running",
-		TaggedResource: sdk.TaggedResource{Tags: sdk.TagMap(tags)},
+		Tags: sdk.TagMap(tags),
 	})
 }
 
@@ -147,7 +145,7 @@ func (m *MockClient) AddServerWithStatus(uuid, name, status string, tags map[str
 	defer m.mu.Unlock()
 	m.Servers = append(m.Servers, sdk.Server{
 		UUID: uuid, Name: name, Status: status,
-		TaggedResource: sdk.TaggedResource{Tags: sdk.TagMap(tags)},
+		Tags: sdk.TagMap(tags),
 	})
 }
 
