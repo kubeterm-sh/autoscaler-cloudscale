@@ -3,7 +3,7 @@ module github.com/ottavo-sh/autoscaler-cloudscale
 go 1.27.5
 
 require (
-	github.com/cloudscale-ch/cloudscale-go-sdk/v8 v8.0.0
+	github.com/cloudscale-ch/cloudscale-go-sdk/v10 v10.2.0
 	github.com/prometheus/client_golang v1.25.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/grpc v1.86.0

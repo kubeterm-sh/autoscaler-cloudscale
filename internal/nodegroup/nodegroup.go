@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	sdk "github.com/cloudscale-ch/cloudscale-go-sdk/v8"
+	sdk "github.com/cloudscale-ch/cloudscale-go-sdk/v10"
 	"k8s.io/apimachinery/pkg/api/resource"
 	"k8s.io/klog/v2"
 
@@ -315,8 +315,8 @@ func (ng *NodeGroup) buildServerRequest(suffix string) *sdk.ServerRequest {
 	return req
 }
 
-func (ng *NodeGroup) buildNetworkInterfaces() *[]sdk.InterfaceRequest {
-	iface := sdk.InterfaceRequest{
+func (ng *NodeGroup) buildNetworkInterfaces() *[]sdk.ServerInterfaceRequest {
+	iface := sdk.ServerInterfaceRequest{
 		Network: ng.cfg.NetworkUUID,
 	}
 	if ng.cfg.SubnetUUID != "" {
@@ -324,7 +324,7 @@ func (ng *NodeGroup) buildNetworkInterfaces() *[]sdk.InterfaceRequest {
 			{Subnet: ng.cfg.SubnetUUID},
 		}
 	}
-	return &[]sdk.InterfaceRequest{iface}
+	return &[]sdk.ServerInterfaceRequest{iface}
 }
 
 // ensureSSHKeys returns an empty slice if nil (cloudscale API rejects null ssh_keys).

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	sdk "github.com/cloudscale-ch/cloudscale-go-sdk/v8"
+	sdk "github.com/cloudscale-ch/cloudscale-go-sdk/v10"
 )
 
 func TestMockClient_CreateAndList(t *testing.T) {
